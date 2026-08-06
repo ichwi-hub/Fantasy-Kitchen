@@ -1,0 +1,124 @@
+[
+  {
+    "id": "recipe_001",
+    "title": "Драконьи крылышки",
+    "description": "Острые куриные крылышки в медово-горчичном соусе с секретным ингредиентом — щепоткой драконьего перца.",
+    "category_id": "feasts",
+    "gradient_start": "#B98B3D",
+    "gradient_end": "#6D4C32",
+    "emoji": "🍗",
+    "prep_time_minutes": 45,
+    "servings": 4,
+    "difficulty": "medium",
+    "created_at": "2024-01-15T10:00:00Z",
+    "is_custom": false,
+    "ingredients": [
+      {"name": "Куриные крылышки", "amount": "1", "unit": "кг"},
+      {"name": "Мёд", "amount": "3", "unit": "ст. л."},
+      {"name": "Горчица дижонская", "amount": "2", "unit": "ст. л."},
+      {"name": "Соевый соус", "amount": "2", "unit": "ст. л."},
+      {"name": "Чеснок", "amount": "3", "unit": "зубчика"},
+      {"name": "Паприка острая", "amount": "1", "unit": "ч. л."},
+      {"name": "Соль", "amount": "1", "unit": "ч. л."}
+    ],
+    "steps": [
+      {"order": 1, "instruction": "Разогрейте духовку до 200°C. Промойте и обсушите крылышки бумажным полотенцем.", "timer": null},
+      {"order": 2, "instruction": "Смешайте мёд, горчицу, соевый соус, измельчённый чеснок и паприку в миске.", "timer": null},
+      {"order": 3, "instruction": "Натрите крылышки солью и выложите на противень.", "timer": null},
+      {"order": 4, "instruction": "Запекайте 30 минут, затем смажьте соусом и запекайте ещё 15 минут.", "timer": 900},
+      {"order": 5, "instruction": "Подавайте горячими, украсив зеленью.", "timer": null}
+    ]
+  },
+  {
+    "id": "recipe_002",
+    "title": "Эльфийский хлеб",
+    "description": "Воздушный хлеб с травами, который пекли ещё древние эльфы в своих лесных пекарнях.",
+    "category_id": "baking",
+    "gradient_start": "#8D6E63",
+    "gradient_end": "#4E342E",
+    "emoji": "🍞",
+    "prep_time_minutes": 120,
+    "servings": 8,
+    "difficulty": "hard",
+    "created_at": "2024-01-16T08:00:00Z",
+    "is_custom": false,
+    "ingredients": [
+      {"name": "Мука пшеничная", "amount": "500", "unit": "г"},
+      {"name": "Дрожжи сухие", "amount": "7", "unit": "г"},
+      {"name": "Тёплая вода", "amount": "300", "unit": "мл"},
+      {"name": "Оливковое масло", "amount": "3", "unit": "ст. л."},
+      {"name": "Розмарин свежий", "amount": "2", "unit": "веточки"},
+      {"name": "Тимьян", "amount": "1", "unit": "ч. л."},
+      {"name": "Соль морская", "amount": "1.5", "unit": "ч. л."},
+      {"name": "Сахар", "amount": "1", "unit": "ч. л."}
+    ],
+    "steps": [
+      {"order": 1, "instruction": "Растворите дрожжи и сахар в тёплой воде. Оставьте на 10 минут до появления пены.", "timer": 600},
+      {"order": 2, "instruction": "Смешайте муку с солью и травами. Сделайте углубление в центре.", "timer": null},
+      {"order": 3, "instruction": "Влейте опару и оливковое масло. Замесите мягкое тесто (8-10 минут).", "timer": null},
+      {"order": 4, "instruction": "Накройте тесто и оставьте в тёплом месте на 1 час до удвоения.", "timer": 3600},
+      {"order": 5, "instruction": "Обомните тесто, сформируйте буханку и выложите на противень.", "timer": null},
+      {"order": 6, "instruction": "Оставьте ещё на 30 минут для подъёма.", "timer": 1800},
+      {"order": 7, "instruction": "Выпекайте при 220°C около 35 минут до золотистой корочки.", "timer": 2100}
+    ]
+  },
+  {
+    "id": "recipe_003",
+    "title": "Зелье бодрости",
+    "description": "Утренний смузи из ягод и специй, который прогонит любую усталость лучше любого заклинания.",
+    "category_id": "potions",
+    "gradient_start": "#9C27B0",
+    "gradient_end": "#4A148C",
+    "emoji": "🧪",
+    "prep_time_minutes": 10,
+    "servings": 2,
+    "difficulty": "easy",
+    "created_at": "2024-01-17T07:00:00Z",
+    "is_custom": false,
+    "ingredients": [
+      {"name": "Черника свежая", "amount": "200", "unit": "г"},
+      {"name": "Банан", "amount": "1", "unit": "шт"},
+      {"name": "Йогурт натуральный", "amount": "200", "unit": "мл"},
+      {"name": "Мёд", "amount": "1", "unit": "ст. л."},
+      {"name": "Имбирь тёртый", "amount": "0.5", "unit": "ч. л."},
+      {"name": "Корица", "amount": "0.25", "unit": "ч. л."},
+      {"name": "Лёд", "amount": "4-5", "unit": "кубиков"}
+    ],
+    "steps": [
+      {"order": 1, "instruction": "Промойте чернику и очистите банан.", "timer": null},
+      {"order": 2, "instruction": "Положите все ингредиенты в блендер.", "timer": null},
+      {"order": 3, "instruction": "Взбивайте 1-2 минуты до однородной консистенции.", "timer": 120},
+      {"order": 4, "instruction": "Разлейте по бокалам и подавайте немедленно.", "timer": null}
+    ]
+  },
+  {
+    "id": "recipe_004",
+    "title": "Феникс крем-брюле",
+    "description": "Нежный десерт с хрустящей карамельной корочкой, восстающий из пепла ваших кулинарных амбиций.",
+    "category_id": "desserts",
+    "gradient_start": "#FF6F00",
+    "gradient_end": "#E65100",
+    "emoji": "🍮",
+    "prep_time_minutes": 60,
+    "servings": 4,
+    "difficulty": "medium",
+    "created_at": "2024-01-18T14:00:00Z",
+    "is_custom": false,
+    "ingredients": [
+      {"name": "Сливки 33%", "amount": "500", "unit": "мл"},
+      {"name": "Яичные желтки", "amount": "5", "unit": "шт"},
+      {"name": "Сахар", "amount": "100", "unit": "г"},
+      {"name": "Ванильный экстракт", "amount": "1", "unit": "ч. л."},
+      {"name": "Коричневый сахар", "amount": "4", "unit": "ст. л."}
+    ],
+    "steps": [
+      {"order": 1, "instruction": "Разогрейте духовку до 150°C. Нагрейте сливки с половиной сахара до растворения.", "timer": 300},
+      {"order": 2, "instruction": "Взбейте желтки с оставшимся сахаром до светлого цвета.", "timer": null},
+      {"order": 3, "instruction": "Тонкой струйкой влейте горячие сливки в желтки, постоянно помешивая.", "timer": null},
+      {"order": 4, "instruction": "Добавьте ваниль и разлейте по формочкам.", "timer": null},
+      {"order": 5, "instruction": "Выпекайте на водяной бане 40-45 минут.", "timer": 2700},
+      {"order": 6, "instruction": "Охладите и поставьте в холодильник минимум на 2 часа.", "timer": 7200},
+      {"order": 7, "instruction": "Перед подачей посыпьте коричневым сахаром и карамелизуйте горелкой.", "timer": null}
+    ]
+  }
+]
